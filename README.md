@@ -8,6 +8,30 @@ My projects range from collaborative editing systems and management platforms to
 
 ## 🚀 Featured Projects
 
+### 📝 DocSync — Real-Time Collaborative Document Editor
+
+🔗 [GitHub Repository](https://github.com/Shouvik1Sarkar/DocSync)
+
+A real-time collaborative document editor that allows multiple users to work on the same document simultaneously, with synchronized editing and document-level access control.
+
+Built around **Yjs and WebSocket-based communication**, DocSync explores collaborative state synchronization, persistent document storage, and managing shared editing sessions.
+
+**Tech:** Node.js, Express, MongoDB, React, Socket.IO, Yjs, y-socket.io, JWT
+
+**Features:**
+- Real-time collaborative document editing
+- Shared document state synchronization using Yjs
+- WebSocket communication with Socket.IO
+- Document creation and management
+- Role-based access control (Owner, Editor, Viewer)
+- Document membership management
+- JWT authentication and email verification
+- Persistent document storage
+
+**Key Learning:** Real-time collaboration, CRDT-based synchronization, WebSocket architecture, shared state management, authorization, and persistent document systems.
+
+---
+
 ### 📝 Synketsuki — Real-Time Collaborative Document Editor
 
 🔗 [GitHub Repository](https://github.com/Shouvik1Sarkar/Synketsuki)
